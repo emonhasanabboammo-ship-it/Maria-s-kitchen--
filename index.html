@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maria's Kitchen | Premium Homemade Gourmet</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <a href="#" class="logo">MARIA'S KITCHEN</a>
+        <span class="nav-contact">📞 01624269561</span>
+    </nav>
+
+    <header>
+        <p class="tagline">PREMIUM HOMEMADE</p>
+        <h1>Taste of Tradition</h1>
+        <div class="line"></div>
+    </header>
+
+    <main class="container">
+        <div class="grid">
+            <div class="card">
+                <img src="Chickenshekhkabab.jpg" alt="Chicken Shekh Kabab">
+                <h3>Chicken Shekh Kabab</h3>
+                <p>Authentic smoky experience.</p>
+                <button class="order-btn" onclick="openModal('Chicken Shekh Kabab')">Order Now</button>
+            </div>
+
+            <div class="card">
+                <img src="Chickenporota.jpg" alt="Chicken Porota">
+                <h3>Premium Chicken Porota</h3>
+                <p>Buttery, multi-layered pastry.</p>
+                <button class="order-btn" onclick="openModal('Chicken Porota')">Order Now</button>
+            </div>
+
+            <div class="card">
+                <img src="Vegetableroll.jpg" alt="Vegetable Roll">
+                <h3>Vegetable Spring Roll</h3>
+                <p>Crispy golden garden veggies.</p>
+                <button class="order-btn" onclick="openModal('Vegetable Roll')">Order Now</button>
+            </div>
+
+            <div class="card">
+                <img src="Cheeseball.jpg" alt="Cheese Ball">
+                <h3>Gourmet Cheese Ball</h3>
+                <p>Rich and velvety center.</p>
+                <button class="order-btn" onclick="openModal('Cheese Ball')">Order Now</button>
+            </div>
+
+            <div class="card">
+                <img src="ChickenOnthon.jpg" alt="Chicken Onthon">
+                <h3>Golden Chicken Wonton</h3>
+                <p>Fried to a signature crunch.</p>
+                <button class="order-btn" onclick="openModal('Chicken Wonton')">Order Now</button>
+            </div>
+
+            <div class="card">
+                <img src="ChickenHalfmoon.jpg" alt="Chicken Halfmoon">
+                <h3>Chicken Halfmoon</h3>
+                <p>Unique blend of spices.</p>
+                <button class="order-btn" onclick="openModal('Chicken Halfmoon')">Order Now</button>
+            </div>
+        </div>
+    </main>
+
+    <div id="orderModal">
+        <div class="modal-content">
+            <span class="close-btn" onclick="closeModal()">Close [X]</span>
+            <h2 id="foodName"></h2>
+            <form id="orderForm">
+                <input type="text" placeholder="Your Name" required>
+                <input type="text" placeholder="Your Address" required>
+                <input type="tel" placeholder="Phone Number" required>
+                <button type="submit" class="order-btn">Confirm Order (COD)</button>
+            </form>
+        </div>
+    </div>
+
+    <footer>
+        © 2026 MARIA'S KITCHEN | CRAFTED BY ZAYAN
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
